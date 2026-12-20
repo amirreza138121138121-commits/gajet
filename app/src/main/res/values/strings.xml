@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ساعت جهانی</string>
+    <string name="config_title">World Clock</string>
+    <string name="widget_description">Three world clocks with city names and dates</string>
+</resources>

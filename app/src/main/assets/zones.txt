@@ -1,0 +1,418 @@
+Europe/Andorra||Andorra|Andorra
+Asia/Dubai||Dubai|United Arab Emirates
+Asia/Kabul||Kabul|Afghanistan
+America/Antigua||Antigua|Antigua & Barbuda
+America/Anguilla||Anguilla|Anguilla
+Europe/Tirane||Tirane|Albania
+Asia/Yerevan||Yerevan|Armenia
+Africa/Luanda||Luanda|Angola
+Antarctica/McMurdo||McMurdo|Antarctica
+Antarctica/Casey||Casey|Antarctica
+Antarctica/Davis||Davis|Antarctica
+Antarctica/DumontDUrville||DumontDUrville|Antarctica
+Antarctica/Mawson||Mawson|Antarctica
+Antarctica/Palmer||Palmer|Antarctica
+Antarctica/Rothera||Rothera|Antarctica
+Antarctica/Syowa||Syowa|Antarctica
+Antarctica/Troll||Troll|Antarctica
+Antarctica/Vostok||Vostok|Antarctica
+America/Argentina/Buenos_Aires|America/Buenos_Aires|Buenos Aires|Argentina
+America/Argentina/Cordoba||Cordoba|Argentina
+America/Argentina/Salta||Salta|Argentina
+America/Argentina/Jujuy||Jujuy|Argentina
+America/Argentina/Tucuman||Tucuman|Argentina
+America/Argentina/Catamarca||Catamarca|Argentina
+America/Argentina/La_Rioja||La Rioja|Argentina
+America/Argentina/San_Juan||San Juan|Argentina
+America/Argentina/Mendoza||Mendoza|Argentina
+America/Argentina/San_Luis||San Luis|Argentina
+America/Argentina/Rio_Gallegos||Rio Gallegos|Argentina
+America/Argentina/Ushuaia||Ushuaia|Argentina
+Pacific/Pago_Pago||Pago Pago|Samoa (American)
+Europe/Vienna||Vienna|Austria
+Australia/Lord_Howe||Lord Howe|Australia
+Antarctica/Macquarie||Macquarie|Australia
+Australia/Hobart||Hobart|Australia
+Australia/Melbourne||Melbourne|Australia
+Australia/Sydney||Sydney|Australia
+Australia/Broken_Hill||Broken Hill|Australia
+Australia/Brisbane||Brisbane|Australia
+Australia/Lindeman||Lindeman|Australia
+Australia/Adelaide||Adelaide|Australia
+Australia/Darwin||Darwin|Australia
+Australia/Perth||Perth|Australia
+Australia/Eucla||Eucla|Australia
+America/Aruba||Aruba|Aruba
+Europe/Mariehamn||Mariehamn|Åland Islands
+Asia/Baku||Baku|Azerbaijan
+Europe/Sarajevo||Sarajevo|Bosnia & Herzegovina
+America/Barbados||Barbados|Barbados
+Asia/Dhaka||Dhaka|Bangladesh
+Europe/Brussels||Brussels|Belgium
+Africa/Ouagadougou||Ouagadougou|Burkina Faso
+Europe/Sofia||Sofia|Bulgaria
+Asia/Bahrain||Bahrain|Bahrain
+Africa/Bujumbura||Bujumbura|Burundi
+Africa/Porto-Novo||Porto-Novo|Benin
+America/St_Barthelemy||St Barthelemy|St Barthelemy
+Atlantic/Bermuda||Bermuda|Bermuda
+Asia/Brunei||Brunei|Brunei
+America/La_Paz||La Paz|Bolivia
+America/Kralendijk||Kralendijk|Caribbean NL
+America/Noronha||Noronha|Brazil
+America/Belem||Belem|Brazil
+America/Fortaleza||Fortaleza|Brazil
+America/Recife||Recife|Brazil
+America/Araguaina||Araguaina|Brazil
+America/Maceio||Maceio|Brazil
+America/Bahia||Bahia|Brazil
+America/Sao_Paulo||Sao Paulo|Brazil
+America/Campo_Grande||Campo Grande|Brazil
+America/Cuiaba||Cuiaba|Brazil
+America/Santarem||Santarem|Brazil
+America/Porto_Velho||Porto Velho|Brazil
+America/Boa_Vista||Boa Vista|Brazil
+America/Manaus||Manaus|Brazil
+America/Eirunepe||Eirunepe|Brazil
+America/Rio_Branco||Rio Branco|Brazil
+America/Nassau||Nassau|Bahamas
+Asia/Thimphu||Thimphu|Bhutan
+Africa/Gaborone||Gaborone|Botswana
+Europe/Minsk||Minsk|Belarus
+America/Belize||Belize|Belize
+America/St_Johns||St Johns|Canada
+America/Halifax||Halifax|Canada
+America/Glace_Bay||Glace Bay|Canada
+America/Moncton||Moncton|Canada
+America/Goose_Bay||Goose Bay|Canada
+America/Blanc-Sablon||Blanc-Sablon|Canada
+America/Toronto||Toronto|Canada
+America/Iqaluit||Iqaluit|Canada
+America/Atikokan||Atikokan|Canada
+America/Winnipeg||Winnipeg|Canada
+America/Resolute||Resolute|Canada
+America/Rankin_Inlet||Rankin Inlet|Canada
+America/Regina||Regina|Canada
+America/Swift_Current||Swift Current|Canada
+America/Edmonton||Edmonton|Canada
+America/Cambridge_Bay||Cambridge Bay|Canada
+America/Inuvik||Inuvik|Canada
+America/Vancouver||Vancouver|Canada
+America/Creston||Creston|Canada
+America/Dawson_Creek||Dawson Creek|Canada
+America/Fort_Nelson||Fort Nelson|Canada
+America/Whitehorse||Whitehorse|Canada
+America/Dawson||Dawson|Canada
+Indian/Cocos||Cocos|Cocos (Keeling) Islands
+Africa/Kinshasa||Kinshasa|Congo (Dem. Rep.)
+Africa/Lubumbashi||Lubumbashi|Congo (Dem. Rep.)
+Africa/Bangui||Bangui|Central African Rep.
+Africa/Brazzaville||Brazzaville|Congo (Rep.)
+Europe/Zurich||Zurich|Switzerland
+Africa/Abidjan||Abidjan|Côte d’Ivoire
+Pacific/Rarotonga||Rarotonga|Cook Islands
+America/Santiago||Santiago|Chile
+America/Coyhaique||Coyhaique|Chile
+America/Punta_Arenas||Punta Arenas|Chile
+Pacific/Easter||Easter|Chile
+Africa/Douala||Douala|Cameroon
+Asia/Shanghai||Shanghai|China
+Asia/Urumqi||Urumqi|China
+America/Bogota||Bogota|Colombia
+America/Costa_Rica||Costa Rica|Costa Rica
+America/Havana||Havana|Cuba
+Atlantic/Cape_Verde||Cape Verde|Cape Verde
+America/Curacao||Curacao|Curaçao
+Indian/Christmas||Christmas|Christmas Island
+Asia/Nicosia||Nicosia|Cyprus
+Asia/Famagusta||Famagusta|Cyprus
+Europe/Prague||Prague|Czech Republic
+Europe/Berlin||Berlin|Germany
+Europe/Busingen||Busingen|Germany
+Africa/Djibouti||Djibouti|Djibouti
+Europe/Copenhagen||Copenhagen|Denmark
+America/Dominica||Dominica|Dominica
+America/Santo_Domingo||Santo Domingo|Dominican Republic
+Africa/Algiers||Algiers|Algeria
+America/Guayaquil||Guayaquil|Ecuador
+Pacific/Galapagos||Galapagos|Ecuador
+Europe/Tallinn||Tallinn|Estonia
+Africa/Cairo||Cairo|Egypt
+Africa/El_Aaiun||El Aaiun|Western Sahara
+Africa/Asmara||Asmara|Eritrea
+Europe/Madrid||Madrid|Spain
+Africa/Ceuta||Ceuta|Spain
+Atlantic/Canary||Canary|Spain
+Africa/Addis_Ababa||Addis Ababa|Ethiopia
+Europe/Helsinki||Helsinki|Finland
+Pacific/Fiji||Fiji|Fiji
+Atlantic/Stanley||Stanley|Falkland Islands
+Pacific/Chuuk||Chuuk|Micronesia
+Pacific/Pohnpei||Pohnpei|Micronesia
+Pacific/Kosrae||Kosrae|Micronesia
+Atlantic/Faroe|Atlantic/Faeroe|Faroe|Faroe Islands
+Europe/Paris||Paris|France
+Africa/Libreville||Libreville|Gabon
+Europe/London||London|Britain (UK)
+America/Grenada||Grenada|Grenada
+Asia/Tbilisi||Tbilisi|Georgia
+America/Cayenne||Cayenne|French Guiana
+Europe/Guernsey||Guernsey|Guernsey
+Africa/Accra||Accra|Ghana
+Europe/Gibraltar||Gibraltar|Gibraltar
+America/Nuuk|America/Godthab|Nuuk|Greenland
+America/Danmarkshavn||Danmarkshavn|Greenland
+America/Scoresbysund||Scoresbysund|Greenland
+America/Thule||Thule|Greenland
+Africa/Banjul||Banjul|Gambia
+Africa/Conakry||Conakry|Guinea
+America/Guadeloupe||Guadeloupe|Guadeloupe
+Africa/Malabo||Malabo|Equatorial Guinea
+Europe/Athens||Athens|Greece
+Atlantic/South_Georgia||South Georgia|South Georgia & the South Sandwich Islands
+America/Guatemala||Guatemala|Guatemala
+Pacific/Guam||Guam|Guam
+Africa/Bissau||Bissau|Guinea-Bissau
+America/Guyana||Guyana|Guyana
+Asia/Hong_Kong||Hong Kong|Hong Kong
+America/Tegucigalpa||Tegucigalpa|Honduras
+Europe/Zagreb||Zagreb|Croatia
+America/Port-au-Prince||Port-au-Prince|Haiti
+Europe/Budapest||Budapest|Hungary
+Asia/Jakarta||Jakarta|Indonesia
+Asia/Pontianak||Pontianak|Indonesia
+Asia/Makassar||Makassar|Indonesia
+Asia/Jayapura||Jayapura|Indonesia
+Europe/Dublin||Dublin|Ireland
+Asia/Jerusalem||Jerusalem|Israel
+Europe/Isle_of_Man||Isle of Man|Isle of Man
+Asia/Kolkata|Asia/Calcutta|Kolkata|India
+Indian/Chagos||Chagos|British Indian Ocean Territory
+Asia/Baghdad||Baghdad|Iraq
+Asia/Tehran||Tehran|Iran
+Atlantic/Reykjavik||Reykjavik|Iceland
+Europe/Rome||Rome|Italy
+Europe/Jersey||Jersey|Jersey
+America/Jamaica||Jamaica|Jamaica
+Asia/Amman||Amman|Jordan
+Asia/Tokyo||Tokyo|Japan
+Africa/Nairobi||Nairobi|Kenya
+Asia/Bishkek||Bishkek|Kyrgyzstan
+Asia/Phnom_Penh||Phnom Penh|Cambodia
+Pacific/Tarawa||Tarawa|Kiribati
+Pacific/Kanton|Pacific/Enderbury|Kanton|Kiribati
+Pacific/Kiritimati||Kiritimati|Kiribati
+Indian/Comoro||Comoro|Comoros
+America/St_Kitts||St Kitts|St Kitts & Nevis
+Asia/Pyongyang||Pyongyang|Korea (North)
+Asia/Seoul||Seoul|Korea (South)
+Asia/Kuwait||Kuwait|Kuwait
+America/Cayman||Cayman|Cayman Islands
+Asia/Almaty||Almaty|Kazakhstan
+Asia/Qyzylorda||Qyzylorda|Kazakhstan
+Asia/Qostanay||Qostanay|Kazakhstan
+Asia/Aqtobe||Aqtobe|Kazakhstan
+Asia/Aqtau||Aqtau|Kazakhstan
+Asia/Atyrau||Atyrau|Kazakhstan
+Asia/Oral||Oral|Kazakhstan
+Asia/Vientiane||Vientiane|Laos
+Asia/Beirut||Beirut|Lebanon
+America/St_Lucia||St Lucia|St Lucia
+Europe/Vaduz||Vaduz|Liechtenstein
+Asia/Colombo||Colombo|Sri Lanka
+Africa/Monrovia||Monrovia|Liberia
+Africa/Maseru||Maseru|Lesotho
+Europe/Vilnius||Vilnius|Lithuania
+Europe/Luxembourg||Luxembourg|Luxembourg
+Europe/Riga||Riga|Latvia
+Africa/Tripoli||Tripoli|Libya
+Africa/Casablanca||Casablanca|Morocco
+Europe/Monaco||Monaco|Monaco
+Europe/Chisinau||Chisinau|Moldova
+Europe/Podgorica||Podgorica|Montenegro
+America/Marigot||Marigot|St Martin (French)
+Indian/Antananarivo||Antananarivo|Madagascar
+Pacific/Majuro||Majuro|Marshall Islands
+Pacific/Kwajalein||Kwajalein|Marshall Islands
+Europe/Skopje||Skopje|North Macedonia
+Africa/Bamako||Bamako|Mali
+Asia/Yangon|Asia/Rangoon|Yangon|Myanmar (Burma)
+Asia/Ulaanbaatar||Ulaanbaatar|Mongolia
+Asia/Hovd||Hovd|Mongolia
+Asia/Macau||Macau|Macau
+Pacific/Saipan||Saipan|Northern Mariana Islands
+America/Martinique||Martinique|Martinique
+Africa/Nouakchott||Nouakchott|Mauritania
+America/Montserrat||Montserrat|Montserrat
+Europe/Malta||Malta|Malta
+Indian/Mauritius||Mauritius|Mauritius
+Indian/Maldives||Maldives|Maldives
+Africa/Blantyre||Blantyre|Malawi
+America/Mexico_City||Mexico City|Mexico
+America/Cancun||Cancun|Mexico
+America/Merida||Merida|Mexico
+America/Monterrey||Monterrey|Mexico
+America/Matamoros||Matamoros|Mexico
+America/Chihuahua||Chihuahua|Mexico
+America/Ciudad_Juarez|America/Ojinaga|Ciudad Juarez|Mexico
+America/Ojinaga||Ojinaga|Mexico
+America/Mazatlan||Mazatlan|Mexico
+America/Bahia_Banderas||Bahia Banderas|Mexico
+America/Hermosillo||Hermosillo|Mexico
+America/Tijuana||Tijuana|Mexico
+Asia/Kuala_Lumpur||Kuala Lumpur|Malaysia
+Asia/Kuching||Kuching|Malaysia
+Africa/Maputo||Maputo|Mozambique
+Africa/Windhoek||Windhoek|Namibia
+Pacific/Noumea||Noumea|New Caledonia
+Africa/Niamey||Niamey|Niger
+Pacific/Norfolk||Norfolk|Norfolk Island
+Africa/Lagos||Lagos|Nigeria
+America/Managua||Managua|Nicaragua
+Europe/Amsterdam||Amsterdam|Netherlands
+Europe/Oslo||Oslo|Norway
+Asia/Kathmandu|Asia/Katmandu|Kathmandu|Nepal
+Pacific/Nauru||Nauru|Nauru
+Pacific/Niue||Niue|Niue
+Pacific/Auckland||Auckland|New Zealand
+Pacific/Chatham||Chatham|New Zealand
+Asia/Muscat||Muscat|Oman
+America/Panama||Panama|Panama
+America/Lima||Lima|Peru
+Pacific/Tahiti||Tahiti|French Polynesia
+Pacific/Marquesas||Marquesas|French Polynesia
+Pacific/Gambier||Gambier|French Polynesia
+Pacific/Port_Moresby||Port Moresby|Papua New Guinea
+Pacific/Bougainville||Bougainville|Papua New Guinea
+Asia/Manila||Manila|Philippines
+Asia/Karachi||Karachi|Pakistan
+Europe/Warsaw||Warsaw|Poland
+America/Miquelon||Miquelon|St Pierre & Miquelon
+Pacific/Pitcairn||Pitcairn|Pitcairn
+America/Puerto_Rico||Puerto Rico|Puerto Rico
+Asia/Gaza||Gaza|Palestine
+Asia/Hebron||Hebron|Palestine
+Europe/Lisbon||Lisbon|Portugal
+Atlantic/Madeira||Madeira|Portugal
+Atlantic/Azores||Azores|Portugal
+Pacific/Palau||Palau|Palau
+America/Asuncion||Asuncion|Paraguay
+Asia/Qatar||Qatar|Qatar
+Indian/Reunion||Reunion|Réunion
+Europe/Bucharest||Bucharest|Romania
+Europe/Belgrade||Belgrade|Serbia
+Europe/Kaliningrad||Kaliningrad|Russia
+Europe/Moscow||Moscow|Russia
+Europe/Simferopol||Simferopol|Ukraine
+Europe/Kirov||Kirov|Russia
+Europe/Volgograd||Volgograd|Russia
+Europe/Astrakhan||Astrakhan|Russia
+Europe/Saratov||Saratov|Russia
+Europe/Ulyanovsk||Ulyanovsk|Russia
+Europe/Samara||Samara|Russia
+Asia/Yekaterinburg||Yekaterinburg|Russia
+Asia/Omsk||Omsk|Russia
+Asia/Novosibirsk||Novosibirsk|Russia
+Asia/Barnaul||Barnaul|Russia
+Asia/Tomsk||Tomsk|Russia
+Asia/Novokuznetsk||Novokuznetsk|Russia
+Asia/Krasnoyarsk||Krasnoyarsk|Russia
+Asia/Irkutsk||Irkutsk|Russia
+Asia/Chita||Chita|Russia
+Asia/Yakutsk||Yakutsk|Russia
+Asia/Khandyga||Khandyga|Russia
+Asia/Vladivostok||Vladivostok|Russia
+Asia/Ust-Nera||Ust-Nera|Russia
+Asia/Magadan||Magadan|Russia
+Asia/Sakhalin||Sakhalin|Russia
+Asia/Srednekolymsk||Srednekolymsk|Russia
+Asia/Kamchatka||Kamchatka|Russia
+Asia/Anadyr||Anadyr|Russia
+Africa/Kigali||Kigali|Rwanda
+Asia/Riyadh||Riyadh|Saudi Arabia
+Pacific/Guadalcanal||Guadalcanal|Solomon Islands
+Indian/Mahe||Mahe|Seychelles
+Africa/Khartoum||Khartoum|Sudan
+Europe/Stockholm||Stockholm|Sweden
+Asia/Singapore||Singapore|Singapore
+Atlantic/St_Helena||St Helena|St Helena
+Europe/Ljubljana||Ljubljana|Slovenia
+Arctic/Longyearbyen||Longyearbyen|Svalbard & Jan Mayen
+Europe/Bratislava||Bratislava|Slovakia
+Africa/Freetown||Freetown|Sierra Leone
+Europe/San_Marino||San Marino|San Marino
+Africa/Dakar||Dakar|Senegal
+Africa/Mogadishu||Mogadishu|Somalia
+America/Paramaribo||Paramaribo|Suriname
+Africa/Juba||Juba|South Sudan
+Africa/Sao_Tome||Sao Tome|Sao Tome & Principe
+America/El_Salvador||El Salvador|El Salvador
+America/Lower_Princes||Lower Princes|St Maarten (Dutch)
+Asia/Damascus||Damascus|Syria
+Africa/Mbabane||Mbabane|Eswatini (Swaziland)
+America/Grand_Turk||Grand Turk|Turks & Caicos Is
+Africa/Ndjamena||Ndjamena|Chad
+Indian/Kerguelen||Kerguelen|French S. Terr.
+Africa/Lome||Lome|Togo
+Asia/Bangkok||Bangkok|Thailand
+Asia/Dushanbe||Dushanbe|Tajikistan
+Pacific/Fakaofo||Fakaofo|Tokelau
+Asia/Dili||Dili|East Timor
+Asia/Ashgabat||Ashgabat|Turkmenistan
+Africa/Tunis||Tunis|Tunisia
+Pacific/Tongatapu||Tongatapu|Tonga
+Europe/Istanbul||Istanbul|Turkey
+America/Port_of_Spain||Port of Spain|Trinidad & Tobago
+Pacific/Funafuti||Funafuti|Tuvalu
+Asia/Taipei||Taipei|Taiwan
+Africa/Dar_es_Salaam||Dar es Salaam|Tanzania
+Europe/Kyiv|Europe/Kiev|Kyiv|Ukraine
+Africa/Kampala||Kampala|Uganda
+Pacific/Midway||Midway|US minor outlying islands
+Pacific/Wake||Wake|US minor outlying islands
+America/New_York||New York|United States
+America/Detroit||Detroit|United States
+America/Kentucky/Louisville||Louisville|United States
+America/Kentucky/Monticello||Monticello|United States
+America/Indiana/Indianapolis||Indianapolis|United States
+America/Indiana/Vincennes||Vincennes|United States
+America/Indiana/Winamac||Winamac|United States
+America/Indiana/Marengo||Marengo|United States
+America/Indiana/Petersburg||Petersburg|United States
+America/Indiana/Vevay||Vevay|United States
+America/Chicago||Chicago|United States
+America/Indiana/Tell_City||Tell City|United States
+America/Indiana/Knox||Knox|United States
+America/Menominee||Menominee|United States
+America/North_Dakota/Center||Center|United States
+America/North_Dakota/New_Salem||New Salem|United States
+America/North_Dakota/Beulah||Beulah|United States
+America/Denver||Denver|United States
+America/Boise||Boise|United States
+America/Phoenix||Phoenix|United States
+America/Los_Angeles||Los Angeles|United States
+America/Anchorage||Anchorage|United States
+America/Juneau||Juneau|United States
+America/Sitka||Sitka|United States
+America/Metlakatla||Metlakatla|United States
+America/Yakutat||Yakutat|United States
+America/Nome||Nome|United States
+America/Adak||Adak|United States
+Pacific/Honolulu||Honolulu|United States
+America/Montevideo||Montevideo|Uruguay
+Asia/Samarkand||Samarkand|Uzbekistan
+Asia/Tashkent||Tashkent|Uzbekistan
+Europe/Vatican||Vatican|Vatican City
+America/St_Vincent||St Vincent|St Vincent
+America/Caracas||Caracas|Venezuela
+America/Tortola||Tortola|Virgin Islands (UK)
+America/St_Thomas||St Thomas|Virgin Islands (US)
+Asia/Ho_Chi_Minh|Asia/Saigon|Ho Chi Minh|Vietnam
+Pacific/Efate||Efate|Vanuatu
+Pacific/Wallis||Wallis|Wallis & Futuna
+Pacific/Apia||Apia|Samoa (western)
+Asia/Aden||Aden|Yemen
+Indian/Mayotte||Mayotte|Mayotte
+Africa/Johannesburg||Johannesburg|South Africa
+Africa/Lusaka||Lusaka|Zambia
+Africa/Harare||Harare|Zimbabwe
